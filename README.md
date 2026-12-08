@@ -1,277 +1,40 @@
-<!-- ============================================================
-     SHRAIZE ALI · GITHUB PROFILE
-     Modern · Professional · Light & Dark mode friendly
-============================================================ -->
+# Shraize Ali
 
-<a name="readme-top"></a>
+**Full-Stack & AI-Integration Engineer** · Faisalabad, Pakistan (GMT+5) · Open to remote and relocation
 
-<!-- ═══════════════════════ HERO BANNER ═══════════════════════ -->
-<div align="center">
-  
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=42&duration=4000&pause=1000&color=2F81F7&center=true&vCenter=true&width=900&height=70&lines=Hi%2C+I'm+Shraize+Ali+%F0%9F%91%8B;Full-Stack+Software+Engineer;Laravel+%2B+React+Native+Specialist;PHP+Craftsman+%E2%80%94+I+write+with+intent" alt="Typing animation"/>
+I build ERP systems, multi-tenant SaaS and offline-first mobile apps, and I own them from the database schema to the App Store release.
 
-<br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-06121F?style=flat-square&logo=linkedin&logoColor=35D3E6)](https://www.linkedin.com/in/shraize-ali-5a054a23a)
+[![Email](https://img.shields.io/badge/Email-06121F?style=flat-square&logo=gmail&logoColor=35D3E6)](mailto:sheziiali38@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-06121F?style=flat-square&logo=whatsapp&logoColor=35D3E6)](https://wa.me/923076087398)
 
-<p>
-  <a href="https://www.linkedin.com/in/shraize-ali-5a054a23a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:sheziali38@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://wa.me/923076087398"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-  <a href="#"><img src="https://komarev.com/ghpvc/?username=shraizemalik&style=for-the-badge&color=2F81F7&label=PROFILE+VIEWS"/></a>
-</p>
+**3+** years of experience · **12+** projects delivered · apps on **Google Play and the App Store**
 
-</div>
+## Selected work
 
-<!-- ═══════════════════════ ABOUT SECTION ═══════════════════════ -->
+Most of this is client work, so the code is private.
 
-##  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Smiling%20Face%20with%20Sunglasses.png" width="32"/></picture> &nbsp;About Me
+| Project | What it is | Built with |
+|---|---|---|
+| **KMI Group ERP** | Costing, billing, stock, gate, planning and director dashboards for a multi-plant manufacturer | PHP, React, React Native, SQL Server, MySQL |
+| **Trevix** | Offline-first field sales and customer app, live on both stores | React Native, Expo, TypeScript, SQLite |
+| **SmartHRM** | Multi-tenant HRMS with live attendance from ZKTeco biometric devices | Laravel 12, Vue 3, Inertia, Python |
+| **GateNode** | Offline-first gate and weighbridge terminal that syncs to the ERP | Python, FastAPI, React, SQLite |
+| **Executive Operations Portal** | Director dashboards, approvals, a WhatsApp inbox and an AI audit assistant | React, TypeScript, MUI, Claude API |
+| **[Ganityagya](https://ganityagya.com/)** | IIT-JEE preparation platform with an AI pipeline that turns papers into a question bank | CodeIgniter, MySQL, Claude API, Python OCR |
+| **Pocketra** | Personal finance platform: one API for a web app and a mobile app | Laravel 12, Sanctum, React 19, Expo |
+| **Bookzee** | Barber and salon booking marketplace with map search and payments | CodeIgniter, MySQL, Razorpay, Google Maps |
 
-<table>
-<tr>
-<td width="60%" valign="top">
+## Experience
 
-<br/>
+- **Software Engineer**, KMI Group (Jul 2024 to present)
+- **Junior Developer**, Bixisoft (Jan 2023 to Jun 2024)
+- **BS Software Engineering**, Riphah International University (2020 to 2024)
 
-```typescript
-const shraize = {
-  role:       "Full-Stack Software Engineer",
-  experience: "3+ years",
-  location:   "Faisalabad, Pakistan 🇵🇰",
+## Tools
 
-  stack: {
-    backend:  ["PHP", "Laravel", "REST APIs"],
-    frontend: ["React", "TypeScript", "Tailwind"],
-    mobile:   ["React Native", "Expo", "SQLite"],
-    database: ["MySQL", "SQL Server"],
-  },
-
-  currentFocus: [
-    "Multi-tenant SaaS architecture",
-    "Offline-first mobile apps",
-    "Scalable REST APIs",
-  ],
-
-  philosophy: "I write PHP with intent. Every line.",
-  openToWork: true,
-};
-```
-
-<br/>
-
-</td>
-<td width="40%" valign="top" align="center">
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="280" alt="coding animation"/>
-
-<br/><br/>
-
-<a href="https://github.com/shraizemalik">
-  <img src="https://img.shields.io/badge/Open_to_Work-15803D?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to Work"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
-
-##  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32"/></picture> &nbsp;Tech Stack
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="20%">
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="48" /><br/>
-<sub><b>Laravel</b></sub>
-</td>
-<td align="center" width="20%">
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="48" /><br/>
-<sub><b>PHP</b></sub>
-</td>
-<td align="center" width="20%">
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" /><br/>
-<sub><b>React</b></sub>
-</td>
-<td align="center" width="20%">
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" /><br/>
-<sub><b>React Native</b></sub>
-</td>
-<td align="center" width="20%">
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" /><br/>
-<sub><b>TypeScript</b></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" /><br/>
-<sub><b>MySQL</b></sub>
-</td>
-<td align="center">
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" /><br/>
-<sub><b>SQL Server</b></sub>
-</td>
-<td align="center">
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="48" /><br/>
-<sub><b>SQLite</b></sub>
-</td>
-<td align="center">
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" /><br/>
-<sub><b>Tailwind</b></sub>
-</td>
-<td align="center">
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" /><br/>
-<sub><b>Git</b></sub>
-</td>
-</tr>
-</table>
-
-</div>
-
-<!-- ═══════════════════════ FEATURED PROJECTS ═══════════════════════ -->
-
-##  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" width="32"/></picture> &nbsp;Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏭 Manufacturing ERP & Field Sales
-
-> Complete ERP system with cross-platform mobile app for field sales teams.
-
-**Highlights**
-- ⚡ **100+ REST APIs** powering all modules
-- 📱 Offline-first mobile app with smart sync
-- 🏬 Modules: Purchase · Production · Sales · Inventory · Finance
-- 🚀 Live on **Play Store** & **App Store**
-
-`Custom PHP MVC` `MySQL` `React Native` `Expo` `SQLite`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏢 Multi-Tenant Distribution ERP
-
-> Multi-tenant SaaS — multiple companies, isolated data, single codebase.
-
-**Highlights**
-- 🔐 Multi-tenancy with data isolation
-- 📦 Distribution + wholesale + repair-service modules
-- 📲 Offline-capable mobile order-taker
-- 🛡️ Secured with **Laravel Sanctum** + RBAC
-
-`Laravel` `MySQL` `Sanctum` `React Native` `REST APIs`
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" valign="top">
-
-### 💈 Multi-Vendor Salon Booking Marketplace
-
-> Location-based marketplace connecting customers with nearby salons and barbershops.
-
-**Highlights**
-- 🗺️ Google Maps integration for nearby search
-- 💳 Online payment integration for bookings
-- 👥 Three dashboards: Customer · Vendor · Admin
-- 🔔 Automated reminders via scheduled jobs
-
-`PHP` `CodeIgniter` `MySQL` `jQuery` `Online Payments`
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════════ STATS ═══════════════════════ -->
-
-##  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Bar%20Chart.png" width="32"/></picture> &nbsp;GitHub Stats
-
-<div align="center">
-
-<a href="https://github.com/shraizemalik">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shraizemalik&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=2F81F7&text_color=C9D1D9&include_all_commits=true&count_private=true" />
-</a>
-<a href="https://github.com/shraizemalik">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shraizemalik&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=C9D1D9&langs_count=8" />
-</a>
-
-</div>
-
-<!-- ═══════════════════════ WHAT I BRING ═══════════════════════ -->
-
-##  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="32"/></picture> &nbsp;What I Bring to the Table
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-
-### 🎯
-### End-to-End Ownership
-
-From requirement gathering to production deployment — I own the entire lifecycle: architecture, database, API, UI, testing, deployment.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### 🏗️
-### Scalable Architecture
-
-I've designed multi-tenant SaaS platforms where multiple companies run on a single codebase with fully isolated data.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### 📱
-### Offline-First Mobile
-
-I build mobile apps that work without connectivity and sync intelligently when back online — published on both stores.
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════════ CONNECT ═══════════════════════ -->
-
-<br/>
-
-<div align="center">
-
-###  Let's Build Something Great Together
-
-<br/>
-
-<a href="mailto:sheziali38@gmail.com">
-  <img src="https://img.shields.io/badge/Send_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/shraize-ali-5a054a23a/">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-&nbsp;
-<a href="https://wa.me/923076087398">
-  <img src="https://img.shields.io/badge/WhatsApp_Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-</a>
-
-<br/><br/>
-
-<sub>📍 <b>Faisalabad, Pakistan</b> &nbsp;·&nbsp; ⏰ <b>Available for full-time roles & freelance projects</b></sub>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="footer"/>
-
-</div>
+- **Backend:** PHP, Laravel, CodeIgniter, Node.js, Python, REST APIs
+- **Frontend:** React, Next.js, Vue 3, TypeScript, Tailwind CSS, MUI
+- **Mobile:** React Native, Expo, offline-first sync with SQLite, push notifications
+- **Data:** MySQL, MariaDB, SQL Server, PostgreSQL, SQLite
+- **AI and integrations:** Claude API, OCR, Razorpay, Paytm, Google Maps, Firebase, ZKTeco
