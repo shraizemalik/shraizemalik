@@ -125,12 +125,16 @@ IIT-JEE preparation platform with an AI pipeline that turns exam papers into a q
 <tr>
 <td valign="top">
 
+<img src="assets/pocketra.webp" width="100%" alt="Pocketra"/>
+
 ### 💰 Pocketra
 Personal finance platform: one Laravel API serving a React web app and an Expo mobile app.
 
 `Laravel 12` `Sanctum` `React 19` `Expo`
 </td>
 <td valign="top">
+
+<img src="assets/bookzee.webp" width="100%" alt="Bookzee"/>
 
 ### 💈 Bookzee
 Barber and salon booking marketplace with map search, payments and role-based dashboards.
